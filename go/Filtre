@@ -1,1 +1,17 @@
 package main
+
+import (
+	"fmt"
+	"math"
+)
+
+func mult(x, y int) int {
+	return x * y
+	var a float64 = 3.14
+	fmt.Println(math.Round(a))
+}
+
+func main() {
+	fmt.Println(mult(10, 5))
+
+}
